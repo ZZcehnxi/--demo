@@ -3,8 +3,6 @@
 基于DSH开发的一款单局制 Roguelike 卡牌构筑游戏（Slay the Spire 类型）。
 在 8 层树状地图上选择前进路线，收集 / 升级 / 交换卡牌，最终击败 BOSS「深渊领主」。
 
-> 玩法与设计细节见 [DESIGN.md](DESIGN.md)。
-
 ---
 
 ## 快速开始
